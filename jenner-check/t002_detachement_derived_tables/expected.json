@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T08:20:00Z",
+  "_captured_run_id": "r_622f43d3bc0048088abf13fddcd66c8e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table Rep_mh_le_s altered.",
+    "NOTE: Table Rep_cm_s altered.",
+    "NOTE: Table TAB created with 4 columns.",
+    "NOTE: 1 row(s) inserted into TAB.",
+    "NOTE: Wrote TAB1 (4 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 14 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
