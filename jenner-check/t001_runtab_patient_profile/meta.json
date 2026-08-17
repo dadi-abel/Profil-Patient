@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_runtab_patient_profile",
+  "source_file": "Profil Patient/Profil Patient bis.sas",
+  "source_blob_sha": "f22bbf6f4a7892c8f30f5f57e75fe418aae427ac",
+  "source_commit": "7b81140bd59fa681624c4e66611a6d25e9e90364",
+  "notes": "AB19001 (ALS trial) per-patient RTF profile generator: sort/join pipeline builds FIND and DEMO report tables, PROC TEMPLATE defines the RTF style and per-section table templates, and %runtab(x) renders one patient's profile (Patient-Level, Demographics, ALSFRS/weight sections) via the 'file print ods=(template=..., columns=(...)); put _ods_;' output-object technique -- kept unmodified from the source. Substituted: the AB19001 clinical libname is replaced with 7 small inline mock datasets (Rep_ifc_dm, Rep_vs, Rep_alsfrs, Rep_fvc, Rep_cm, Rep_mh_le, Rep_vd) shaped to the same columns %runtab reads, and the hardcoded M:\\...\\data out\\<id>.rtf Windows path becomes a relative ./<id>.rtf. Two %runtab() calls exercise two synthetic patients end-to-end."
+}

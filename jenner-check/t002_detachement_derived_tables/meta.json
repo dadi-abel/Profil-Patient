@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_detachement_derived_tables",
+  "source_file": "Profil Patient/Profil Patient Detachement.sas",
+  "source_blob_sha": "65df64025d791e8e15daee50dd740feb8744dedd",
+  "source_commit": "7b81140bd59fa681624c4e66611a6d25e9e90364",
+  "notes": "Detachement.sas's own derivation logic: FVC-by-visit ordering capped at the last 5 visits per patient (retain n / first.SUBJID / output pattern), ALTER TABLE MODIFY widening two Medical History and CM character columns to $20, and the placeholder-table technique (PROC SQL CREATE TABLE with a blank row via INSERT, then a two-dataset DATA step SET that broadcasts that single blank row across every patient in PT_LIST) building TAB1/TAB1_BIS/TAB2/TAB2_BIS -- all kept unmodified. Substituted: the AB19001 clinical libname is replaced with 3 small inline mock datasets (Rep_fvc, Rep_mh_le, Rep_cm) plus a small Rep_vd patient list, and the M:\\ Reports libname is dropped in favor of plain WORK tables. Two PROC PRINTs added at the end (not in the source) so the run has visible listing output for the snapshot."
+}

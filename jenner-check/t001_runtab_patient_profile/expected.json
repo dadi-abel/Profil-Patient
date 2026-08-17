@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T08:15:00Z",
+  "_captured_run_id": "r_46fbbd269e404f94b11e73434473760a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: TABLE template 'rep_vd_tab' has been stored (6 columns, 6 definitions).",
+    "NOTE: TABLE template 'demo_tab' has been stored (8 columns, 8 definitions).",
+    "NOTE: TABLE template 'find_tab' has been stored (4 columns, 5 definitions).",
+    "NOTE: Macro variable PATIENTNUMBER = AB19001-001,AB19001-002,AB19001-003",
+    "NOTE: Macro variable USUBJID = AB19001-001",
+    "NOTE: Macro variable USUBJID = AB19001-002"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "WARNING: Apparent symbolic reference"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
